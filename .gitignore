@@ -1,0 +1,19 @@
+# Environment variables
+.env
+.env.*
+
+# Claude Code local settings
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Vercel
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini

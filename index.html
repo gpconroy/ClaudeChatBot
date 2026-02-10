@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>gary_conroy@matrix:~</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <canvas id="matrix-rain"></canvas>
+    <div id="scanline-overlay"></div>
+
+    <main id="terminal">
+        <div class="terminal-header">
+            <div class="terminal-dots">
+                <span class="terminal-dot red"></span>
+                <span class="terminal-dot yellow"></span>
+                <span class="terminal-dot green"></span>
+            </div>
+            <span class="terminal-title">gary_conroy@matrix:~</span>
+        </div>
+
+        <div id="messages" aria-live="polite"></div>
+
+        <div class="input-area">
+            <span class="prompt-symbol">&gt;</span>
+            <input
+                type="text"
+                id="chat-input"
+                placeholder="Enter message..."
+                autocomplete="off"
+                spellcheck="false"
+            >
+            <button id="send-btn">SEND</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
